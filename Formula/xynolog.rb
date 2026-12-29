@@ -2,8 +2,8 @@ class Xynolog < Formula
   desc "Command-line tool for running and managing local Xynolog stacks"
   homepage "https://github.com/xynolog/cli"
   url "https://github.com/xynolog/cli.git",
-      tag:      "v26.12.1",
-      revision: "1ea08e022f114c0ee064c9cfee341f407ada1526"
+      tag:      "v26.12.2",
+      revision: "782b34195a9ab6b12bbfeec04945ceb31e2c5731"
   license "Apache-2.0"
 
   depends_on "go" => :build
