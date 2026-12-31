@@ -1,7 +1,7 @@
 class Xynolog < Formula
   desc "Command-line tool for running and managing local Xynolog stacks"
-  homepage "https://github.com/xynolog/cli"
-  url "https://github.com/xynolog/cli.git",
+  homepage "https://github.com/Xynoros/cli"
+  url "https://github.com/Xynoros/cli.git",
       tag:      "v26.12.2",
       revision: "782b34195a9ab6b12bbfeec04945ceb31e2c5731"
   license "Apache-2.0"
