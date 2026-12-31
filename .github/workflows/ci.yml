@@ -27,7 +27,7 @@ jobs:
     permissions:
       issues: write
 
-  # What `brew install xynoros/xynolog/xynolog` does, on both systems
+  # What `brew install xynoros/xynoros/xynolog` does, on both systems
   # Homebrew runs on: the formula passes brew's style and audit, builds from
   # its pinned source, and passes its own test.
   formula:
@@ -39,10 +39,10 @@ jobs:
     runs-on: ${{ matrix.os }}
     steps:
       - uses: Homebrew/actions/setup-homebrew@b5774e604ae5b43db5b6eb59a831cb604f1ce660
-      - run: brew style xynoros/xynolog
-      - run: brew audit --strict --online --formula xynoros/xynolog/xynolog
-      - run: brew install --build-from-source xynoros/xynolog/xynolog
-      - run: brew test xynoros/xynolog/xynolog
+      - run: brew style xynoros/xynoros
+      - run: brew audit --strict --online --formula xynoros/xynoros/xynolog
+      - run: brew install --build-from-source xynoros/xynoros/xynolog
+      - run: brew test xynoros/xynoros/xynolog
 
   # What the ruleset requires. It waits for every other job, a census holds
   # that list to the workflow's jobs, and it fails when any of them failed or
