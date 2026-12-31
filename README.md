@@ -3,7 +3,7 @@
 Install Xynolog with:
 
 ```sh
-brew install xynolog/xynolog/xynolog
+brew install xynoros/xynoros/xynolog
 ```
 
 Homebrew builds the formula from a pinned Xynolog source snapshot. Xynolog also
