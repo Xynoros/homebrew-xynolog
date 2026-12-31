@@ -38,7 +38,7 @@ jobs:
         os: [macos-latest, ubuntu-latest]
     runs-on: ${{ matrix.os }}
     steps:
-      - uses: Homebrew/actions/setup-homebrew@b5774e604ae5b43db5b6eb59a831cb604f1ce660
+      - uses: Homebrew/actions/setup-homebrew@adc387859055a3361ce97cd8b835d79563269a3f
       - run: brew style xynoros/xynoros
       - run: brew audit --strict --online --formula xynoros/xynoros/xynoros
       - run: brew install --build-from-source xynoros/xynoros/xynoros
